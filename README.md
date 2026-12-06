@@ -3,6 +3,8 @@
 <img src="hero.svg" alt="Soham Kolte: Game Developer, Software Developer, Graphics Programming Enthusiast. A rotating 3D wireframe." width="100%"/>
 
 <br/>
+<br/>
+<br/>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-sohamarts.netlify.app-ffb21e?style=for-the-badge&labelColor=231d52)](https://sohamarts.netlify.app/)
 [![Email](https://img.shields.io/badge/EMAIL-sohamarts.dev@gmail.com-9b7bff?style=for-the-badge&labelColor=231d52&logo=gmail&logoColor=white)](mailto:sohamarts.dev@gmail.com)
